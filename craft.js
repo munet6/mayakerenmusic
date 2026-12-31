@@ -27,6 +27,8 @@ const images = [
   "craftpics/merch1.JPG",
   "craftpics/merch2.JPG",
   "craftpics/merch3.JPG",
+  "craftpics/crosslegged house show poster.png",
+
   // Add more image file paths as needed
 ];
 
@@ -58,6 +60,7 @@ const captions = [
   "Travel altar and incense holder Slow Burn Merch, indigo colorway (silk, cotton, mohair, copper)",
   "Travel altar and incense holder Slow Burn Merch, lilac colorway (silk, cotton, mohair, copper)",
   "Travel altars looking pretty",
+  "Gig poster for house show with Crosslegged (pencil)",
     
   // Add corresponding captions for each image
 ];
